@@ -30,7 +30,7 @@ declare namespace daab {
     message: M;
 
     send(...content: SendableContent[]): void;
-    download(file: RemoteFile, callback: (path: string) => void): void;
+    download(file: RemoteFile, callback: (path: string, err: Error | unknown) => void): void;
     announce(...content: string[]): void;
     leave(user?: { id: string }): void;
   };

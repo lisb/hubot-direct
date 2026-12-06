@@ -133,6 +133,13 @@ exports = (robot: Robot<Direct>) => {
     res.download(file, (path) => {
       console.log(`downloaded to ${path}`);
     });
+    res.download(file, (path, err) => {
+      if (err) {
+        console.log(err);
+        return;
+      }
+      console.log(`downloaded to ${path}`);
+    });
   };
   robot.respond('file', (res) => {
     const type: string | undefined = res.message.type;
