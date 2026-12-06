@@ -6,6 +6,7 @@ const proxyURL = process.env.HUBOT_DIRECT_PROXY_URL || process.env.HTTPS_PROXY |
 const talkWithBot = process.env.HUBOT_DIRECT_TALKWITHBOT;
 const storage_path = process.env.HUBOT_DIRECT_STORAGE_PATH; // eslint-disable-line camelcase
 const storage_quota = process.env.HUBOT_DIRECT_STORAGE_QUOTA; // eslint-disable-line camelcase
+const download_dir = process.env.HUBOT_DIRECT_DOWNLOAD_DIR; // eslint-disable-line camelcase
 const ws_config = (() => { try { return JSON.parse(process.env.HUBOT_DIRECT_WS_CONFIG); } catch (error) {} })(); // eslint-disable-line camelcase
 const offline = process.env.HUBOT_DIRECT_OFFLINE;
 const initTimeout = Number(process.env.HUBOT_DIRECT_INIT_TIMEOUT) || 0; // s
@@ -94,6 +95,7 @@ class Direct extends Adapter {
       talkWithBot,
       storage_path, // eslint-disable-line camelcase
       storage_quota, // eslint-disable-line camelcase
+      download_dir, // eslint-disable-line camelcase
       ws_config, // eslint-disable-line camelcase
       internalLogger: logger
     };
