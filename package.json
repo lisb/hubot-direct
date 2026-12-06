@@ -1,6 +1,6 @@
 {
   "name": "hubot-direct",
-  "version": "5.0.0",
+  "version": "5.1.0",
   "description": "Direct adapter for GitHub's Hubot",
   "author": "L is B corp.",
   "license": "MIT",
@@ -28,11 +28,14 @@
     "url": "https://github.com/lisb/hubot-direct/issues"
   },
   "dependencies": {
-    "direct-js": ">=4 <5",
+    "direct-js": ">=4.1.0 <5",
     "pino": "^8.11.0"
   },
+  "peerDependencies": {
+    "lisb-hubot": ">=5.2.0 <6"
+  },
   "devDependencies": {
-    "lisb-hubot": ">=5 <6",
+    "lisb-hubot": ">=5.2.0 <6",
     "semistandard": "^17.0.0",
     "typescript": "^5.1.3"
   }
