@@ -124,7 +124,7 @@ class Direct extends Adapter {
     };
 
     bot.on('TextMessage',
-      withAuthor((envelope, msg) => self.receive(new TextMessage(envelope, msg.content, msg.id, msg.mention)))
+      withAuthor((envelope, msg) => self.receive(new TextMessage(envelope, msg.content, msg.id, msg.mention, msg.type)))
     );
 
     bot.on('EnterMessage',

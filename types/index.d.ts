@@ -269,12 +269,14 @@ declare global {
         user: User,
         text: string,
         id: string,
-        mention?: { all: boolean; me: boolean; data: daab.Mention[] }
+        mention?: { all: boolean; me: boolean; data: daab.Mention[] },
+        type?: string
       ): TextMessage;
 
       mentionAll?: boolean;
       mentionMe?: boolean;
       mentions?: daab.Mention[];
+      type?: string;
     }
 
     interface Robot<A extends Adapter = Adapter> {

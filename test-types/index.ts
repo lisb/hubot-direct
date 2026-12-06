@@ -135,6 +135,8 @@ exports = (robot: Robot<Direct>) => {
     });
   };
   robot.respond('file', (res) => {
+    const type: string | undefined = res.message.type;
+    console.log(type);
     onFile(res, res.json);
   });
   robot.respond('files', (res) => {
